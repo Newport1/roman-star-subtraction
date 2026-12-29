@@ -1,0 +1,561 @@
+{
+ "settings": {
+  "link_px": 3.0,
+  "signal_snr": 3.0,
+  "absent_sigma": 3.0,
+  "cat_neighbours": 12
+ },
+ "error_scale": {
+  "F062": 1.3819045563816965,
+  "F146": 2.003696043242319,
+  "F158": 1.8734977152223693,
+  "F213": 1.2280524035948166
+ },
+ "inputs": {
+  "forced_sha256": "667c79bb535cac099eab219ab0cf0945299d1692e331da41276be1ed6bdd3279",
+  "vetting_sha256": "2ce492484897458f5eee584359cf9c833d669f6f5563fc94937325022a1c23bd"
+ },
+ "confirmed_217": {
+  "two or more positions": 211,
+  "one position only": 3,
+  "one position, absent at others": 0,
+  "one position, others too shallow": 2,
+  "no position reaches the signal level": 1,
+  "no usable exposure": 0,
+  "n": 217
+ },
+ "all_293": {
+  "two or more positions": 270,
+  "one position only": 6,
+  "one position, absent at others": 1,
+  "one position, others too shallow": 3,
+  "no position reaches the signal level": 10,
+  "no usable exposure": 3
+ },
+ "real_232": {
+  "two or more positions": 224,
+  "one position only": 3,
+  "one position, absent at others": 0,
+  "one position, others too shallow": 2,
+  "no position reaches the signal level": 3,
+  "no usable exposure": 0
+ },
+ "controls": {
+  "real": {
+   "two or more positions": 279,
+   "one position only": 13,
+   "one position, absent at others": 0,
+   "one position, others too shallow": 1,
+   "no position reaches the signal level": 0,
+   "no usable exposure": 0,
+   "n": 293
+  },
+  "blank": {
+   "two or more positions": 246,
+   "one position only": 12,
+   "one position, absent at others": 0,
+   "one position, others too shallow": 12,
+   "no position reaches the signal level": 21,
+   "no usable exposure": 2,
+   "n": 293
+  },
+  "random": {
+   "two or more positions": 47,
+   "one position only": 12,
+   "one position, absent at others": 3,
+   "one position, others too shallow": 9,
+   "no position reaches the signal level": 199,
+   "no usable exposure": 0,
+   "n": 270
+  },
+  "random_off_spike": {
+   "two or more positions": 5,
+   "one position only": 10,
+   "one position, absent at others": 0,
+   "one position, others too shallow": 3,
+   "no position reaches the signal level": 182,
+   "no usable exposure": 0,
+   "n": 200
+  },
+  "random_on_spike": {
+   "two or more positions": 42,
+   "one position only": 2,
+   "one position, absent at others": 3,
+   "one position, others too shallow": 6,
+   "no position reaches the signal level": 17,
+   "no usable exposure": 0,
+   "n": 70
+  }
+ },
+ "defects": [
+  {
+   "id": "r2-380466",
+   "first_class": "unmodelled star",
+   "confirmed": "True",
+   "class": "one position, absent at others",
+   "absent_at": [
+    [
+     "WFI17",
+     1884,
+     3398,
+     "F146"
+    ]
+   ],
+   "positions": [
+    {
+     "sca": "WFI16",
+     "x": 1871,
+     "y": 2288,
+     "signal": true,
+     "snr": {
+      "F062": 0.1,
+      "F146": 5.5,
+      "F158": 2.4,
+      "F213": 0.8
+     }
+    },
+    {
+     "sca": "WFI16",
+     "x": 1834,
+     "y": 396,
+     "signal": false,
+     "snr": {
+      "F062": -0.4,
+      "F146": 2.5,
+      "F158": 2.2,
+      "F213": -1.6
+     }
+    },
+    {
+     "sca": "WFI17",
+     "x": 1884,
+     "y": 3398,
+     "signal": false,
+     "snr": {
+      "F062": -0.2,
+      "F146": 0.5,
+      "F158": 2.3,
+      "F213": 0.2
+     }
+    }
+   ]
+  }
+ ],
+ "sensitivity": {
+  "all empty positions (used)": {
+   "scale": {
+    "F062": 1.3819045563816965,
+    "F146": 2.003696043242319,
+    "F158": 1.8734977152223693,
+    "F213": 1.2280524035948166
+   },
+   "confirmed_217": {
+    "two or more positions": 211,
+    "one position only": 3,
+    "one position, absent at others": 0,
+    "one position, others too shallow": 2,
+    "no position reaches the signal level": 1,
+    "no usable exposure": 0
+   },
+   "real_232": {
+    "two or more positions": 224,
+    "one position only": 3,
+    "one position, absent at others": 0,
+    "one position, others too shallow": 2,
+    "no position reaches the signal level": 3,
+    "no usable exposure": 0
+   },
+   "random_off_spike": {
+    "two or more positions": 5,
+    "one position only": 10,
+    "one position, absent at others": 0,
+    "one position, others too shallow": 3,
+    "no position reaches the signal level": 182,
+    "no usable exposure": 0
+   },
+   "absent_at_others": [
+    "r2-380466"
+   ],
+   "absent_at_others_detail": [
+    {
+     "id": "r2-380466",
+     "first_class": "unmodelled star",
+     "absent_at": [
+      [
+       "WFI17",
+       1884,
+       3398,
+       "F146"
+      ]
+     ]
+    }
+   ]
+  },
+  "empty positions off spikes": {
+   "scale": {
+    "F062": 1.2002239644122414,
+    "F146": 1.5806469574397155,
+    "F158": 1.472191912662786,
+    "F213": 1.1612638447395622
+   },
+   "confirmed_217": {
+    "two or more positions": 213,
+    "one position only": 3,
+    "one position, absent at others": 0,
+    "one position, others too shallow": 1,
+    "no position reaches the signal level": 0,
+    "no usable exposure": 0
+   },
+   "real_232": {
+    "two or more positions": 226,
+    "one position only": 3,
+    "one position, absent at others": 0,
+    "one position, others too shallow": 1,
+    "no position reaches the signal level": 2,
+    "no usable exposure": 0
+   },
+   "random_off_spike": {
+    "two or more positions": 8,
+    "one position only": 10,
+    "one position, absent at others": 1,
+    "one position, others too shallow": 3,
+    "no position reaches the signal level": 178,
+    "no usable exposure": 0
+   },
+   "absent_at_others": [],
+   "absent_at_others_detail": []
+  },
+  "none": {
+   "scale": null,
+   "confirmed_217": {
+    "two or more positions": 214,
+    "one position only": 3,
+    "one position, absent at others": 0,
+    "one position, others too shallow": 0,
+    "no position reaches the signal level": 0,
+    "no usable exposure": 0
+   },
+   "real_232": {
+    "two or more positions": 228,
+    "one position only": 3,
+    "one position, absent at others": 1,
+    "one position, others too shallow": 0,
+    "no position reaches the signal level": 0,
+    "no usable exposure": 0
+   },
+   "random_off_spike": {
+    "two or more positions": 15,
+    "one position only": 10,
+    "one position, absent at others": 4,
+    "one position, others too shallow": 5,
+    "no position reaches the signal level": 166,
+    "no usable exposure": 0
+   },
+   "absent_at_others": [
+    "27316",
+    "525807"
+   ],
+   "absent_at_others_detail": [
+    {
+     "id": "27316",
+     "first_class": "smooth halo",
+     "absent_at": [
+      [
+       "WFI07",
+       2472,
+       701,
+       "F146"
+      ]
+     ]
+    },
+    {
+     "id": "525807",
+     "first_class": "distinct faint source",
+     "absent_at": [
+      [
+       "WFI18",
+       1598,
+       3167,
+       "F158"
+      ]
+     ]
+    }
+   ]
+  }
+ },
+ "shortlist": [
+  {
+   "id": "26077",
+   "first_class": "galaxy or part of one",
+   "confirmed": "True",
+   "class": "two or more positions",
+   "absent_at": [],
+   "positions": [
+    {
+     "sca": "WFI07",
+     "x": 3137,
+     "y": 1602,
+     "signal": true,
+     "snr": {
+      "F062": 1.0,
+      "F146": 55.8,
+      "F158": 55.7,
+      "F213": 50.9
+     }
+    },
+    {
+     "sca": "WFI08",
+     "x": 3100,
+     "y": 2700,
+     "signal": true,
+     "snr": {
+      "F158": 55.3
+     }
+    }
+   ]
+  },
+  {
+   "id": "192921",
+   "first_class": "galaxy or part of one",
+   "confirmed": "True",
+   "class": "two or more positions",
+   "absent_at": [],
+   "positions": [
+    {
+     "sca": "WFI08",
+     "x": 544,
+     "y": 1630,
+     "signal": true,
+     "snr": {
+      "F062": 7.4,
+      "F146": 16.1,
+      "F158": 10.3,
+      "F213": 7.4
+     }
+    },
+    {
+     "sca": "WFI09",
+     "x": 473,
+     "y": 2158,
+     "signal": true,
+     "snr": {
+      "F062": 8.6,
+      "F146": 13.2,
+      "F158": 9.5,
+      "F213": 4.9
+     }
+    },
+    {
+     "sca": "WFI05",
+     "x": 1243,
+     "y": 3830,
+     "signal": true,
+     "snr": {
+      "F158": 10.2
+     }
+    },
+    {
+     "sca": "WFI05",
+     "x": 3129,
+     "y": 1867,
+     "signal": true,
+     "snr": {
+      "F158": 9.9
+     }
+    }
+   ]
+  },
+  {
+   "id": "257708",
+   "first_class": "galaxy or part of one",
+   "confirmed": "True",
+   "class": "two or more positions",
+   "absent_at": [],
+   "positions": [
+    {
+     "sca": "WFI09",
+     "x": 730,
+     "y": 3305,
+     "signal": true,
+     "snr": {
+      "F062": 0.2,
+      "F146": 9.7,
+      "F158": 9.7,
+      "F213": 11.5
+     }
+    },
+    {
+     "sca": "WFI06",
+     "x": 3376,
+     "y": 3583,
+     "signal": true,
+     "snr": {
+      "F062": 0.3,
+      "F146": 13.6,
+      "F158": 10.7,
+      "F213": 16.7
+     }
+    },
+    {
+     "sca": "WFI05",
+     "x": 3402,
+     "y": 1065,
+     "signal": true,
+     "snr": {
+      "F158": 10.5
+     }
+    },
+    {
+     "sca": "WFI09",
+     "x": 2664,
+     "y": 1295,
+     "signal": true,
+     "snr": {
+      "F158": 9.4
+     }
+    },
+    {
+     "sca": "WFI09",
+     "x": 754,
+     "y": 1346,
+     "signal": true,
+     "snr": {
+      "F158": 10.4
+     }
+    },
+    {
+     "sca": "WFI06",
+     "x": 3394,
+     "y": 1606,
+     "signal": true,
+     "snr": {
+      "F158": 10.0
+     }
+    }
+   ]
+  },
+  {
+   "id": "271107",
+   "first_class": "galaxy or part of one",
+   "confirmed": "True",
+   "class": "two or more positions",
+   "absent_at": [],
+   "positions": [
+    {
+     "sca": "WFI09",
+     "x": 888,
+     "y": 2131,
+     "signal": true,
+     "snr": {
+      "F062": -1.2,
+      "F146": 9.7,
+      "F158": 11.3,
+      "F213": 8.8
+     }
+    },
+    {
+     "sca": "WFI09",
+     "x": 2797,
+     "y": 2081,
+     "signal": true,
+     "snr": {
+      "F062": 0.8,
+      "F146": 9.0,
+      "F158": 9.7,
+      "F213": 7.9
+     }
+    },
+    {
+     "sca": "WFI06",
+     "x": 3531,
+     "y": 2399,
+     "signal": true,
+     "snr": {
+      "F062": 0.4,
+      "F146": 12.1,
+      "F158": 9.5,
+      "F213": 10.7
+     }
+    },
+    {
+     "sca": "WFI09",
+     "x": 2831,
+     "y": 105,
+     "signal": true,
+     "snr": {
+      "F158": 9.3
+     }
+    },
+    {
+     "sca": "WFI09",
+     "x": 915,
+     "y": 159,
+     "signal": true,
+     "snr": {
+      "F158": 9.5
+     }
+    },
+    {
+     "sca": "WFI06",
+     "x": 3552,
+     "y": 408,
+     "signal": true,
+     "snr": {
+      "F158": 9.0
+     }
+    }
+   ]
+  }
+ ],
+ "real_share": {
+  "before": 0.7918088737201365,
+  "after": 0.7918088737201365,
+  "n_after": 232
+ },
+ "confirmed_in_other_bands": {
+  "before": 217,
+  "after": 217
+ },
+ "no_usable_exposure": [
+  "206865",
+  "295690",
+  "88783"
+ ],
+ "untested_confirmed": 6,
+ "download_to_settle": {
+  "targets_helped": 1,
+  "files": [
+   "r0106001001001001001_0003_wfi14_f213",
+   "r0106001001001001001_0004_wfi14_f213",
+   "r0106001001001001001_0005_wfi14_f213",
+   "r0106001001001001001_0006_wfi14_f213",
+   "r0106001001001001001_0009_wfi14_f213",
+   "r0106001001001002001_0005_wfi14_f062",
+   "r0106001001001002001_0006_wfi14_f062",
+   "r0106001001001002001_0007_wfi14_f062",
+   "r0106001001001002001_0008_wfi14_f062",
+   "r0106001001001002001_0009_wfi14_f062",
+   "r0106001001001002001_0010_wfi14_f062",
+   "r0106001001001002001_0011_wfi14_f062",
+   "r0106001001001002001_0012_wfi14_f062",
+   "r0106001001001002001_0017_wfi14_f062",
+   "r0106001001001002001_0018_wfi14_f062",
+   "r0106001001001002001_0019_wfi14_f062",
+   "r0106001001001004001_0003_wfi14_f146",
+   "r0106001001001004001_0004_wfi14_f146",
+   "r0106001001001004001_0005_wfi14_f146",
+   "r0106001001001004001_0006_wfi14_f146",
+   "r0106001001001004001_0009_wfi14_f146"
+  ],
+  "n_files": 21,
+  "size_gb_estimate": 4.5
+ },
+ "untested_ids": [
+  "295539",
+  "413012",
+  "552813",
+  "r2-145691",
+  "r2-203600",
+  "r2-658912"
+ ]
+}

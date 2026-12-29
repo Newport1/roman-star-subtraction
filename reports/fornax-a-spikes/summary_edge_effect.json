@@ -1,0 +1,48 @@
+{
+  "groups": {
+    "within_10_px": {
+      "detections": 1106,
+      "uncatalogued": 127,
+      "share": 0.11482820976491863
+    },
+    "beyond_10_px": {
+      "detections": 6435,
+      "uncatalogued": 166,
+      "share": 0.025796425796425798
+    },
+    "touching_an_edge": {
+      "detections": 544,
+      "uncatalogued": 96,
+      "share": 0.17647058823529413
+    },
+    "not_touching": {
+      "detections": 6997,
+      "uncatalogued": 197,
+      "share": 0.028154923538659424
+    }
+  },
+  "all": {
+    "new_arcmin2": 18.353243027777776,
+    "control_arcmin2": 26.34560561111111,
+    "uncatalogued": 293,
+    "density_new": 15.964481021503515,
+    "density_control": 9.109678613680504,
+    "ratio": 1.7524746699108322,
+    "ratio_ci95": [
+      1.4066668771799373,
+      2.268493812576954
+    ]
+  },
+  "away_from_edges": {
+    "new_arcmin2": 15.428330194444444,
+    "control_arcmin2": 25.731790256944443,
+    "uncatalogued": 166,
+    "density_new": 10.759427488774813,
+    "density_control": 8.627460343148378,
+    "ratio": 1.2471141055223243,
+    "ratio_ci95": [
+      1.0016792410349,
+      1.6608205314146725
+    ]
+  }
+}

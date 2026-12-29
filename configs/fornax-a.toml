@@ -1,0 +1,10 @@
+[optics]
+filters = ["F062", "F146", "F158", "F213"]
+fov_pixels = 129
+oversample = 4
+grid_detector = "WFI01"
+grid_positions = [[2048, 2048], [1024, 3072]]
+
+[selection]
+max_stars = 5
+stamp_size = 129

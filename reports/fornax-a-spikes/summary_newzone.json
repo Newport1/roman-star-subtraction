@@ -1,0 +1,513 @@
+{
+  "schema_version": 1,
+  "created": "2026-12-12T20:45:01+00:00",
+  "settings": {
+    "aperture_arcsec": 0.2,
+    "annulus_arcsec": [
+      0.6,
+      1.0
+    ],
+    "edge_margin_arcsec": 1.5,
+    "on_spike_deg": 3.0,
+    "mirror_source_snr": 5.0,
+    "confirm_snr": 3.0,
+    "confirm_single_snr": 4.0,
+    "n_locus_blank": 3000,
+    "min_locus": 25,
+    "locus_neighbours": 150,
+    "colour_err_floor": 0.05,
+    "outlier_sigma": 3.5,
+    "variable_chi2": 4.0,
+    "flux_floor": 0.03,
+    "persistence_hours": 12.0,
+    "persistence_pixels": 4.0,
+    "persistence_mag": 20.0,
+    "shape_radius_px": 12,
+    "shape_background_px": [
+      14,
+      20
+    ],
+    "known_source_semimajor": 1.5,
+    "streak_snr": 8.0,
+    "streak_spike_deg": 1.5,
+    "streak_along_deg": 5.0,
+    "model_radius_px": 1560,
+    "distant_star_px": 9000,
+    "distant_star_mag": 9.5,
+    "seed": 20261212
+  },
+  "inputs": {
+    "master": {
+      "path": "data/processed/fornax-a/catalog/master_l3.parquet",
+      "sha256": "67497d8da0b98b77127e97d11deddf30a63e9c543c36cd1aa790d00145379668"
+    },
+    "classes": {
+      "path": "configs/fornax-a-newzone-classes.json",
+      "sha256": "de6bad6f0ad97c3ae6eb39dd7a77ac1cb74e3c1b808944e2a3054bc57ea366c7"
+    },
+    "residual_detections": {
+      "path": "data/processed/fornax-a/spikes-detector-long-spikes/residual_detections.parquet",
+      "sha256": "e7bdba4133c36be85c3f81a9241b8fec502accbfb6efbcecffa33870d4afce23"
+    },
+    "light_targets": {
+      "path": "data/processed/fornax-a/spikes-detector-long-spikes/confirmed_light_targets.parquet",
+      "sha256": "d7e2b9d2fb605ea4581bc4f03ecf512435981ac1dbbaf62c2a2c32f8eda1dcd4"
+    },
+    "forced": {
+      "path": "data/processed/fornax-a/newzone-vetting/_long-spikes/forced.parquet",
+      "sha256": "667c79bb535cac099eab219ab0cf0945299d1692e331da41276be1ed6bdd3279"
+    },
+    "shapes": {
+      "path": "data/processed/fornax-a/newzone-vetting/_long-spikes/shapes.parquet",
+      "sha256": "29f9eb75a763c16e2edc86955d770a785dca9af655aac6aee36aaecd09d05146"
+    }
+  },
+  "exposures": 735,
+  "confirmation_rates": {
+    "random_off_spike": {
+      "n": 189,
+      "confirmed": 13
+    },
+    "random_on_spike": {
+      "n": 64,
+      "confirmed": 9
+    },
+    "real_off_spike": {
+      "n": 234,
+      "confirmed": 233
+    },
+    "real_on_spike": {
+      "n": 46,
+      "confirmed": 46
+    },
+    "blank_off_spike": {
+      "n": 242,
+      "confirmed": 231
+    },
+    "blank_on_spike": {
+      "n": 0,
+      "confirmed": 0
+    }
+  },
+  "summary": {
+    "n": 293,
+    "by_class": {
+      "distinct faint source": {
+        "all": 110,
+        "confirmed": 104,
+        "not testable (F158 only)": 2,
+        "not confirmed in other bands": 4
+      },
+      "galaxy or part of one": {
+        "all": 122,
+        "confirmed": 113,
+        "not testable (F158 only)": 9
+      },
+      "spike of a very bright star outside its model": {
+        "all": 0
+      },
+      "spike residual": {
+        "all": 21,
+        "confirmed": 9,
+        "not confirmed in other bands": 10,
+        "not testable (F158 only)": 2
+      },
+      "unmodelled star": {
+        "all": 17,
+        "confirmed": 15,
+        "not testable (F158 only)": 1,
+        "not confirmed in other bands": 1
+      },
+      "smooth halo": {
+        "all": 11,
+        "not confirmed in other bands": 5,
+        "confirmed": 5,
+        "not testable (F158 only)": 1
+      },
+      "bright galaxy core": {
+        "all": 0
+      },
+      "detector defect": {
+        "all": 3,
+        "not testable (F158 only)": 3
+      },
+      "unclear": {
+        "all": 9,
+        "not testable (F158 only)": 2,
+        "confirmed": 7
+      }
+    },
+    "real": 232,
+    "real_confirmed": 217,
+    "real_untested": 11,
+    "real_in_catalogued_light": 135,
+    "star_light": 38,
+    "tested": 273,
+    "tested_real": 221,
+    "passed": 253,
+    "passed_not_real": 36,
+    "purity": {
+      "all": {
+        "share": 0.7918088737201365,
+        "n": 293,
+        "stars": 112,
+        "ci95": [
+          0.7058768035516094,
+          0.8614464350910135
+        ]
+      },
+      "on_spike": {
+        "share": 0.6888888888888889,
+        "n": 90,
+        "stars": 42,
+        "ci95": [
+          0.51,
+          0.835470423563778
+        ]
+      },
+      "off_spike": {
+        "share": 0.8374384236453202,
+        "n": 203,
+        "stars": 98,
+        "ci95": [
+          0.7637150220913107,
+          0.9047619047619048
+        ]
+      },
+      "tested": {
+        "share": 0.8095238095238095,
+        "n": 273,
+        "stars": 104,
+        "ci95": [
+          0.7287825891097471,
+          0.8724310094408134
+        ]
+      },
+      "confirmed_in_another_band": {
+        "share": 0.857707509881423,
+        "n": 253,
+        "stars": 98,
+        "ci95": [
+          0.7933744361397386,
+          0.9070670294715057
+        ]
+      },
+      "note": "from the visual classes; brackets cover the sample of stars, not errors of the eye"
+    },
+    "class_matched_beyond_0.1_arcsec": 7,
+    "cut_by_mask_edge": {
+      "distinct faint source": 13,
+      "galaxy or part of one": 58,
+      "spike of a very bright star outside its model": 0,
+      "spike residual": 12,
+      "unmodelled star": 8,
+      "smooth halo": 3,
+      "bright galaxy core": 0,
+      "detector defect": 2,
+      "unclear": 0
+    },
+    "distant_spike_rule": 0,
+    "classified_but_no_longer_detected": {
+      "12946": "distinct faint source",
+      "14003": "distinct faint source",
+      "14004": "galaxy or part of one",
+      "14006": "galaxy or part of one",
+      "14223": "galaxy or part of one",
+      "17936": "unmodelled star",
+      "17939": "unmodelled star",
+      "19332": "distinct faint source",
+      "21551": "smooth halo",
+      "21590": "distinct faint source",
+      "35106": "galaxy or part of one",
+      "48595": "galaxy or part of one",
+      "48596": "galaxy or part of one",
+      "48597": "spike of a very bright star outside its model",
+      "48672": "smooth halo",
+      "48724": "spike of a very bright star outside its model",
+      "52996": "galaxy or part of one",
+      "74247": "distinct faint source",
+      "74577": "galaxy or part of one",
+      "74578": "distinct faint source",
+      "76150": "distinct faint source",
+      "76254": "galaxy or part of one",
+      "76319": "distinct faint source",
+      "88784": "distinct faint source",
+      "88831": "spike of a very bright star outside its model",
+      "89129": "spike of a very bright star outside its model",
+      "89141": "distinct faint source",
+      "89158": "spike of a very bright star outside its model",
+      "89876": "spike of a very bright star outside its model",
+      "89877": "spike of a very bright star outside its model",
+      "89884": "spike of a very bright star outside its model",
+      "89885": "spike of a very bright star outside its model",
+      "89886": "spike of a very bright star outside its model",
+      "89887": "spike of a very bright star outside its model",
+      "89888": "spike of a very bright star outside its model",
+      "89889": "spike of a very bright star outside its model",
+      "89892": "spike of a very bright star outside its model",
+      "89893": "spike of a very bright star outside its model",
+      "89900": "spike of a very bright star outside its model",
+      "89901": "spike of a very bright star outside its model",
+      "89902": "spike of a very bright star outside its model",
+      "89903": "spike of a very bright star outside its model",
+      "89904": "spike of a very bright star outside its model",
+      "89905": "spike of a very bright star outside its model",
+      "89939": "galaxy or part of one",
+      "89977": "spike of a very bright star outside its model",
+      "89979": "spike of a very bright star outside its model",
+      "89980": "spike of a very bright star outside its model",
+      "90116": "galaxy or part of one",
+      "90117": "galaxy or part of one",
+      "90145": "spike of a very bright star outside its model",
+      "90147": "spike of a very bright star outside its model",
+      "91813": "distinct faint source",
+      "91822": "distinct faint source",
+      "104450": "spike residual",
+      "125923": "distinct faint source",
+      "127678": "distinct faint source",
+      "127691": "distinct faint source",
+      "127692": "smooth halo",
+      "161773": "spike residual",
+      "161789": "distinct faint source",
+      "162097": "galaxy or part of one",
+      "162251": "distinct faint source",
+      "163646": "distinct faint source",
+      "196100": "galaxy or part of one",
+      "201412": "galaxy or part of one",
+      "201431": "distinct faint source",
+      "201577": "galaxy or part of one",
+      "225338": "distinct faint source",
+      "225457": "galaxy or part of one",
+      "228559": "galaxy or part of one",
+      "228560": "galaxy or part of one",
+      "237307": "distinct faint source",
+      "246027": "galaxy or part of one",
+      "247197": "distinct faint source",
+      "247198": "distinct faint source",
+      "264422": "galaxy or part of one",
+      "264587": "distinct faint source",
+      "266094": "galaxy or part of one",
+      "266103": "galaxy or part of one",
+      "267689": "distinct faint source",
+      "267691": "galaxy or part of one",
+      "267701": "galaxy or part of one",
+      "267897": "galaxy or part of one",
+      "267917": "galaxy or part of one",
+      "268968": "distinct faint source",
+      "269169": "distinct faint source",
+      "289098": "spike residual",
+      "289155": "distinct faint source",
+      "293731": "unmodelled star",
+      "294087": "distinct faint source",
+      "294159": "distinct faint source",
+      "334276": "galaxy or part of one",
+      "334405": "galaxy or part of one",
+      "337559": "distinct faint source",
+      "338234": "smooth halo",
+      "342662": "bright galaxy core",
+      "342663": "bright galaxy core",
+      "342664": "bright galaxy core",
+      "342665": "bright galaxy core",
+      "342666": "bright galaxy core",
+      "342667": "bright galaxy core",
+      "342668": "bright galaxy core",
+      "342669": "bright galaxy core",
+      "342670": "bright galaxy core",
+      "385883": "spike residual",
+      "385896": "unmodelled star",
+      "385906": "unmodelled star",
+      "385918": "unmodelled star",
+      "385972": "galaxy or part of one",
+      "399169": "distinct faint source",
+      "401970": "distinct faint source",
+      "408698": "galaxy or part of one",
+      "408699": "galaxy or part of one",
+      "412732": "spike residual",
+      "412796": "spike residual",
+      "412842": "distinct faint source",
+      "436325": "distinct faint source",
+      "463202": "distinct faint source",
+      "464537": "distinct faint source",
+      "468821": "galaxy or part of one",
+      "516354": "distinct faint source",
+      "520703": "distinct faint source",
+      "526008": "distinct faint source",
+      "526029": "galaxy or part of one",
+      "526176": "distinct faint source",
+      "526195": "distinct faint source",
+      "526784": "distinct faint source",
+      "527238": "distinct faint source",
+      "530150": "unclear",
+      "531217": "distinct faint source",
+      "531477": "spike residual",
+      "533286": "distinct faint source",
+      "561907": "distinct faint source",
+      "562529": "distinct faint source",
+      "562910": "galaxy or part of one",
+      "590352": "distinct faint source",
+      "600850": "galaxy or part of one",
+      "607129": "distinct faint source",
+      "618095": "distinct faint source",
+      "625795": "galaxy or part of one",
+      "628544": "smooth halo",
+      "628545": "galaxy or part of one",
+      "650426": "galaxy or part of one",
+      "650471": "distinct faint source",
+      "650768": "distinct faint source",
+      "667424": "galaxy or part of one",
+      "678290": "galaxy or part of one",
+      "r2-42546": "spike residual",
+      "r2-73234": "distinct faint source",
+      "r2-94559": "galaxy or part of one",
+      "r2-94596": "galaxy or part of one",
+      "r2-94774": "distinct faint source",
+      "r2-94776": "galaxy or part of one"
+    }
+  },
+  "shortlist": [
+    {
+      "key": "test:22192",
+      "ra": 51.089629791989445,
+      "dec": -36.94779360738813,
+      "f158_mag_segment": 22.241706053409047,
+      "nearest_gaia_arcsec": 40.90325133439305,
+      "nearest_gaia_g": 20.07000732421875,
+      "aperture": {
+        "F062": {
+          "flux_njy": 17.52712158667225,
+          "scatter_njy": 9.297503231063157,
+          "controls": 212,
+          "exposures": 1
+        },
+        "F146": {
+          "flux_njy": 1268.2893686819432,
+          "scatter_njy": 6.231641103604036,
+          "controls": 210,
+          "exposures": 1
+        },
+        "F158": {
+          "flux_njy": 1623.3970422153905,
+          "scatter_njy": 6.916388912716902,
+          "controls": 248,
+          "exposures": 4
+        },
+        "F213": {
+          "flux_njy": 2728.9798123661267,
+          "scatter_njy": 30.329670518289205,
+          "controls": 204,
+          "exposures": 1
+        }
+      },
+      "id": "26077",
+      "note": "Very red galaxy 0.6 arcsec from a brighter red galaxy, in one halo; below 2 sigma in F062 (added after the 21 new exposures)"
+    },
+    {
+      "key": "test:260562",
+      "ra": 50.76451923058374,
+      "dec": -36.931902493545145,
+      "f158_mag_segment": 25.10581580649948,
+      "nearest_gaia_arcsec": 5.438835812286959,
+      "nearest_gaia_g": 16.401824951171875,
+      "aperture": {
+        "F062": {
+          "flux_njy": 5.432605934224539,
+          "scatter_njy": 6.94121951472159,
+          "controls": 23,
+          "exposures": 4
+        },
+        "F146": {
+          "flux_njy": 129.7192549012661,
+          "scatter_njy": 7.346804495273276,
+          "controls": 23,
+          "exposures": 4
+        },
+        "F158": {
+          "flux_njy": 174.7289363396419,
+          "scatter_njy": 6.95228108407106,
+          "controls": 23,
+          "exposures": 14
+        },
+        "F213": {
+          "flux_njy": 481.21530963275063,
+          "scatter_njy": 23.29444144379913,
+          "controls": 23,
+          "exposures": 4
+        }
+      },
+      "id": "257708",
+      "note": "Compact red source, absent in F062; probably a distant or dusty galaxy"
+    },
+    {
+      "key": "test:264600",
+      "ra": 50.73147670364952,
+      "dec": -36.90987362889634,
+      "f158_mag_segment": 23.84554876559873,
+      "nearest_gaia_arcsec": 15.251261685064751,
+      "nearest_gaia_g": 13.811756134033203,
+      "aperture": {
+        "F062": {
+          "flux_njy": 0.5011749656127202,
+          "scatter_njy": 6.326766501681472,
+          "controls": 250,
+          "exposures": 4
+        },
+        "F146": {
+          "flux_njy": 128.4735941765313,
+          "scatter_njy": 6.047479444917364,
+          "controls": 250,
+          "exposures": 4
+        },
+        "F158": {
+          "flux_njy": 176.69989544302024,
+          "scatter_njy": 5.896992782068713,
+          "controls": 250,
+          "exposures": 12
+        },
+        "F213": {
+          "flux_njy": 322.986258670077,
+          "scatter_njy": 17.960422314336462,
+          "controls": 250,
+          "exposures": 4
+        }
+      },
+      "id": "271107",
+      "note": "Elongated red source, absent in F062; probably a dusty edge-on galaxy"
+    },
+    {
+      "key": "test:178039",
+      "ra": 50.80543729288647,
+      "dec": -37.03004556049364,
+      "f158_mag_segment": 23.407417227145125,
+      "nearest_gaia_arcsec": 43.32551618349223,
+      "nearest_gaia_g": 11.082513809204102,
+      "aperture": {
+        "F062": {
+          "flux_njy": 51.794389790788685,
+          "scatter_njy": 5.081324439531899,
+          "controls": 250,
+          "exposures": 12
+        },
+        "F146": {
+          "flux_njy": 159.97558150404734,
+          "scatter_njy": 12.265478567548563,
+          "controls": 250,
+          "exposures": 6
+        },
+        "F158": {
+          "flux_njy": 192.62940545207883,
+          "scatter_njy": 15.673971653072762,
+          "controls": 250,
+          "exposures": 12
+        },
+        "F213": {
+          "flux_njy": 200.3729553374331,
+          "scatter_njy": 22.47579291867816,
+          "controls": 250,
+          "exposures": 6
+        }
+      },
+      "id": "192921",
+      "note": "Detection beside a thin red streak 3.4 arcsec from a spiral galaxy; the streak is already catalogued; probably a background edge-on galaxy"
+    }
+  ]
+}

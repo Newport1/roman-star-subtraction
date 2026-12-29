@@ -1,0 +1,1169 @@
+{
+ "answered": {
+  "tests": 293,
+  "controls": 59,
+  "missing": [
+   "ptqgcl"
+  ],
+  "unreadable": {
+   "batch_01.txt": [],
+   "batch_02.txt": [],
+   "batch_03.txt": [],
+   "batch_04.txt": [],
+   "batch_05.txt": [],
+   "batch_06.txt": [],
+   "batch_07.txt": [
+    "ptqgcl, spike of very bright star outside its model, 2, straight streak crosses "
+   ],
+   "third_01.txt": []
+  }
+ },
+ "first_real_share": 0.7918088737201365,
+ "blind_real_share": {
+  "value": 0.7781569965870307,
+  "ci95": [
+   0.7075027427523708,
+   0.8382916449539691
+  ]
+ },
+ "agreement": {
+  "real_vs_not": {
+   "agreement": {
+    "value": 0.8976109215017065,
+    "ci95": [
+     0.859487117160914,
+     0.9321578281988157
+    ]
+   },
+   "kappa": {
+    "value": 0.696771077687319,
+    "ci95": [
+     0.5687159079223462,
+     0.8025938159564596
+    ]
+   }
+  },
+  "classes": {
+   "agreement": {
+    "value": 0.7679180887372014,
+    "ci95": [
+     0.7123090094836669,
+     0.8267200083310191
+    ]
+   },
+   "kappa": {
+    "value": 0.659930361166109,
+    "ci95": [
+     0.5767500856804628,
+     0.7453389275297873
+    ]
+   }
+  }
+ },
+ "disputed": 30,
+ "third_looks": 30,
+ "revised_real_share": {
+  "value": 0.7815699658703071,
+  "ci95": [
+   0.7087359529087991,
+   0.8417989002356638
+  ]
+ },
+ "disagreement_range": [
+  0.7337883959044369,
+  0.8361774744027304
+ ],
+ "control_errors": {
+  "catalogued": {
+   "n": 20,
+   "wrong": 0,
+   "share": 0.0,
+   "answers": {
+    "distinct faint source": 15,
+    "galaxy or part of one": 5
+   }
+  },
+  "empty_off_spike": {
+   "n": 20,
+   "wrong": 2,
+   "share": 0.1,
+   "answers": {
+    "galaxy or part of one": 2,
+    "nothing at the centre": 16,
+    "smooth halo": 1,
+    "unclear": 1
+   }
+  },
+  "empty_on_spike": {
+   "n": 19,
+   "wrong": 1,
+   "share": 0.05263157894736842,
+   "answers": {
+    "galaxy or part of one": 1,
+    "nothing at the centre": 4,
+    "spike of a very bright star outside its model": 2,
+    "spike residual": 12
+   }
+  },
+  "empty_all": {
+   "n": 39,
+   "wrong": 3,
+   "share": 0.07692307692307693
+  }
+ },
+ "changed": [
+  {
+   "code": "ahroct",
+   "key": "test:170021",
+   "id": "184902",
+   "star_id": "gaia:4854554706642237184",
+   "first": "distinct faint source",
+   "blind": "galaxy or part of one",
+   "confidence": 2,
+   "reason": "edge of galaxy, many compact sources around"
+  },
+  {
+   "code": "ascpwe",
+   "key": "test:21563",
+   "id": "25448",
+   "star_id": "gaia:4854558967249777152",
+   "first": "unclear",
+   "blind": "distinct faint source",
+   "confidence": 2,
+   "reason": "compact knot sitting on spike lines",
+   "third": "distinct faint source",
+   "third_reason": "compact blob on streak, seen in F158, F062, F146"
+  },
+  {
+   "code": "azkoht",
+   "key": "test:602597",
+   "id": "590310",
+   "star_id": "gaia:4854650398513588736",
+   "first": "smooth halo",
+   "blind": "galaxy or part of one",
+   "confidence": 2,
+   "reason": "edge of round compact galaxy",
+   "third": "galaxy or part of one",
+   "third_reason": "edge of bright compact galaxy, extended in F062"
+  },
+  {
+   "code": "bekels",
+   "key": "test:171227",
+   "id": "186108",
+   "star_id": "gaia:4854554706642237184",
+   "first": "distinct faint source",
+   "blind": "smooth halo",
+   "confidence": 2,
+   "reason": "smooth outskirts of bright galaxy",
+   "third": "galaxy or part of one",
+   "third_reason": "edge of bright galaxy with faint knots"
+  },
+  {
+   "code": "bvekwl",
+   "key": "test:653277",
+   "id": "661013",
+   "star_id": "gaia:4854649092843534976",
+   "first": "galaxy or part of one",
+   "blind": "distinct faint source",
+   "confidence": 3,
+   "reason": "compact faint source"
+  },
+  {
+   "code": "dayxgj",
+   "key": "test:559150",
+   "id": "604853",
+   "star_id": "gaia:4854643011169894656",
+   "first": "galaxy or part of one",
+   "blind": "distinct faint source",
+   "confidence": 2,
+   "reason": "small dot above an edge-on galaxy"
+  },
+  {
+   "code": "deqydx",
+   "key": "test:171275",
+   "id": "186156",
+   "star_id": "gaia:4854554706642237184",
+   "first": "distinct faint source",
+   "blind": "smooth halo",
+   "confidence": 2,
+   "reason": "halo light of a bright galaxy, no source",
+   "third": "smooth halo",
+   "third_reason": "outer light of bright galaxy, no source"
+  },
+  {
+   "code": "dhpqst",
+   "key": "test:178039",
+   "id": "192921",
+   "star_id": "gaia:4854554706642237184",
+   "first": "galaxy or part of one",
+   "blind": "distinct faint source",
+   "confidence": 2,
+   "reason": "compact dot in a bright galaxy halo"
+  },
+  {
+   "code": "dlktoj",
+   "key": "test:655166",
+   "id": "668378",
+   "star_id": "gaia:4854649363425089920",
+   "first": "galaxy or part of one",
+   "blind": "distinct faint source",
+   "confidence": 2,
+   "reason": "compact source slightly offset"
+  },
+  {
+   "code": "dwzgkn",
+   "key": "test:417136",
+   "id": "412578",
+   "star_id": "gaia:4854454135687487360",
+   "first": "spike residual",
+   "blind": "spike of a very bright star outside its model",
+   "confidence": 2,
+   "reason": "streak stays after subtraction and runs through the 13\" view"
+  },
+  {
+   "code": "dyoqmv",
+   "key": "test:640255",
+   "id": "646685",
+   "star_id": "gaia:4854446885782695552",
+   "first": "galaxy or part of one",
+   "blind": "distinct faint source",
+   "confidence": 1,
+   "reason": "elongated feature near star spikes, odd"
+  },
+  {
+   "code": "ernqsq",
+   "key": "test:102220",
+   "id": "114661",
+   "star_id": "gaia:4854439704597825792",
+   "first": "galaxy or part of one",
+   "blind": "distinct faint source",
+   "confidence": 2,
+   "reason": "compact source beside a galaxy"
+  },
+  {
+   "code": "ewbbai",
+   "key": "test:77721",
+   "id": "63513",
+   "star_id": "gaia:4854548968565931136",
+   "first": "galaxy or part of one",
+   "blind": "smooth halo",
+   "confidence": 2,
+   "reason": "smooth light just off a bright galaxy core",
+   "third": "smooth halo",
+   "third_reason": "halo beside bright galaxy core"
+  },
+  {
+   "code": "fanuua",
+   "key": "test:281189",
+   "id": "286662",
+   "star_id": "gaia:4854742345173267328",
+   "first": "unmodelled star",
+   "blind": "galaxy or part of one",
+   "confidence": 1,
+   "reason": "diffuse clumps beside rayed bright object, odd",
+   "third": "galaxy or part of one",
+   "third_reason": "diffuse patch beside unmodelled star with rays, seen in all bands"
+  },
+  {
+   "code": "fdyphe",
+   "key": "test:654844",
+   "id": "668055",
+   "star_id": "gaia:4854649363425089920",
+   "first": "galaxy or part of one",
+   "blind": "distinct faint source",
+   "confidence": 2,
+   "reason": "small extended source next to spike"
+  },
+  {
+   "code": "fmvbqd",
+   "key": "test:274933",
+   "id": "280398",
+   "star_id": "gaia:4854742345173267328",
+   "first": "unclear",
+   "blind": "unmodelled star",
+   "confidence": 2,
+   "reason": "rays of bright unsubtracted object nearby"
+  },
+  {
+   "code": "fquact",
+   "key": "test:15650",
+   "id": "19663",
+   "star_id": "gaia:4854545429512865920",
+   "first": "distinct faint source",
+   "blind": "unmodelled star",
+   "confidence": 1,
+   "reason": "faint blob in the rays of a star that was not subtracted",
+   "third": "distinct faint source",
+   "third_reason": "small blob among rays of unsubtracted star"
+  },
+  {
+   "code": "gbstvu",
+   "key": "test:145552",
+   "id": "r2-145691",
+   "star_id": "gaia:4854546735182944256",
+   "first": "distinct faint source",
+   "blind": "galaxy or part of one",
+   "confidence": 1,
+   "reason": "knot in outer arm of spiral"
+  },
+  {
+   "code": "gsmfvt",
+   "key": "test:102840",
+   "id": "r2-100203",
+   "star_id": "gaia:4854439945115533184",
+   "first": "unclear",
+   "blind": "distinct faint source",
+   "confidence": 2,
+   "reason": "faint compact dot",
+   "third": "distinct faint source",
+   "third_reason": "small knot, spike passes off centre"
+  },
+  {
+   "code": "hepuhs",
+   "key": "test:102204",
+   "id": "r2-109726",
+   "star_id": "gaia:4854439704597825792",
+   "first": "galaxy or part of one",
+   "blind": "smooth halo",
+   "confidence": 2,
+   "reason": "outer light of a large galaxy",
+   "third": "smooth halo",
+   "third_reason": "outer disk light of large galaxy"
+  },
+  {
+   "code": "hisoke",
+   "key": "test:285395",
+   "id": "296110",
+   "star_id": "gaia:4854426647896822016",
+   "first": "unmodelled star",
+   "blind": "spike residual",
+   "confidence": 3,
+   "reason": "spike through centre"
+  },
+  {
+   "code": "htelba",
+   "key": "test:21699",
+   "id": "25584",
+   "star_id": "gaia:4854558967249777152",
+   "first": "unmodelled star",
+   "blind": "spike residual",
+   "confidence": 3,
+   "reason": "spike of star in view crosses centre"
+  },
+  {
+   "code": "hwiiwj",
+   "key": "test:178043",
+   "id": "192925",
+   "star_id": "gaia:4854554706642237184",
+   "first": "distinct faint source",
+   "blind": "smooth halo",
+   "confidence": 1,
+   "reason": "outer edge of a bright galaxy halo",
+   "third": "galaxy or part of one",
+   "third_reason": "outer arm or edge of large galaxy"
+  },
+  {
+   "code": "iecirp",
+   "key": "test:656540",
+   "id": "669758",
+   "star_id": "gaia:4854649363425089920",
+   "first": "galaxy or part of one",
+   "blind": "distinct faint source",
+   "confidence": 2,
+   "reason": "small compact source"
+  },
+  {
+   "code": "imigrj",
+   "key": "test:21361",
+   "id": "25246",
+   "star_id": "gaia:4854558967249777152",
+   "first": "unclear",
+   "blind": "distinct faint source",
+   "confidence": 1,
+   "reason": "compact knot sitting on a long unmodelled streak, odd",
+   "third": "spike of a very bright star outside its model",
+   "third_reason": "streak crosses whole 13\" view, compact knot on it at centre, odd"
+  },
+  {
+   "code": "ivjedh",
+   "key": "test:178183",
+   "id": "193065",
+   "star_id": "gaia:4854554706642237184",
+   "first": "distinct faint source",
+   "blind": "spike residual",
+   "confidence": 2,
+   "reason": "faint knot on a streak next to a compact source",
+   "third": "spike of a very bright star outside its model",
+   "third_reason": "straight streak crosses whole 13\" view, knot just beside centre"
+  },
+  {
+   "code": "ivzygm",
+   "key": "test:377859",
+   "id": "385990",
+   "star_id": "gaia:4854429499755107712",
+   "first": "galaxy or part of one",
+   "blind": "distinct faint source",
+   "confidence": 2,
+   "reason": "compact source in a chain of three"
+  },
+  {
+   "code": "izhwum",
+   "key": "test:655168",
+   "id": "668380",
+   "star_id": "gaia:4854649363425089920",
+   "first": "distinct faint source",
+   "blind": "spike residual",
+   "confidence": 1,
+   "reason": "dark blob along an over-subtracted spike",
+   "third": "spike residual",
+   "third_reason": "dark lump next to oversubtracted spike"
+  },
+  {
+   "code": "jahwhi",
+   "key": "test:78282",
+   "id": "64316",
+   "star_id": "gaia:4854549380882787712",
+   "first": "unmodelled star",
+   "blind": "spike residual",
+   "confidence": 2,
+   "reason": "leftover spike streak beside star"
+  },
+  {
+   "code": "kmuchz",
+   "key": "test:289591",
+   "id": "293673",
+   "star_id": "gaia:4854431492619927424",
+   "first": "unmodelled star",
+   "blind": "spike residual",
+   "confidence": 3,
+   "reason": "spike through centre"
+  },
+  {
+   "code": "kozhdy",
+   "key": "test:573984",
+   "id": "r2-573615",
+   "star_id": "gaia:4854644797876288256",
+   "first": "galaxy or part of one",
+   "blind": "distinct faint source",
+   "confidence": 2,
+   "reason": "bright compact source, all bands"
+  },
+  {
+   "code": "kpnerx",
+   "key": "test:98837",
+   "id": "103876",
+   "star_id": "gaia:4854750797668893184",
+   "first": "galaxy or part of one",
+   "blind": "distinct faint source",
+   "confidence": 2,
+   "reason": "small elongated source, also F146"
+  },
+  {
+   "code": "kwniiw",
+   "key": "test:656652",
+   "id": "669870",
+   "star_id": "gaia:4854650948269404416",
+   "first": "spike residual",
+   "blind": "galaxy or part of one",
+   "confidence": 2,
+   "reason": "upper end of galaxy under spike",
+   "third": "spike residual",
+   "third_reason": "leftover spike segment above edge-on galaxy"
+  },
+  {
+   "code": "lsfhxn",
+   "key": "test:559044",
+   "id": "604747",
+   "star_id": "gaia:4854643011169894656",
+   "first": "distinct faint source",
+   "blind": "smooth halo",
+   "confidence": 2,
+   "reason": "smooth outskirts of large galaxy below",
+   "third": "galaxy or part of one",
+   "third_reason": "faint knot on outskirts of large galaxy"
+  },
+  {
+   "code": "mmknwd",
+   "key": "test:612014",
+   "id": "618151",
+   "star_id": "gaia:4854641293182978304",
+   "first": "galaxy or part of one",
+   "blind": "distinct faint source",
+   "confidence": 2,
+   "reason": "small knot, also F062 F146"
+  },
+  {
+   "code": "mrhser",
+   "key": "test:656558",
+   "id": "669776",
+   "star_id": "gaia:4854649363425089920",
+   "first": "galaxy or part of one",
+   "blind": "distinct faint source",
+   "confidence": 2,
+   "reason": "compact source on galaxy halo"
+  },
+  {
+   "code": "mwbaqy",
+   "key": "test:633697",
+   "id": "640043",
+   "star_id": "gaia:4854637135654636288",
+   "first": "distinct faint source",
+   "blind": "spike of a very bright star outside its model",
+   "confidence": 2,
+   "reason": "streak running through the whole 13\" view",
+   "third": "spike of a very bright star outside its model",
+   "third_reason": "streak not removed, crosses whole 13\" view, also in F062/F146"
+  },
+  {
+   "code": "ncumyo",
+   "key": "test:78280",
+   "id": "64314",
+   "star_id": "gaia:4854549380882787712",
+   "first": "unmodelled star",
+   "blind": "distinct faint source",
+   "confidence": 2,
+   "reason": "compact blob among star rays, seen in F062 and F213",
+   "third": "distinct faint source",
+   "third_reason": "knot among rays of unsubtracted star, clear in F213"
+  },
+  {
+   "code": "ndrowa",
+   "key": "test:559043",
+   "id": "604746",
+   "star_id": "gaia:4854643011169894656",
+   "first": "unclear",
+   "blind": "smooth halo",
+   "confidence": 2,
+   "reason": "halo of a bright galaxy"
+  },
+  {
+   "code": "nqebrb",
+   "key": "test:90860",
+   "id": "86279",
+   "star_id": "gaia:4854561234992473472",
+   "first": "galaxy or part of one",
+   "blind": "distinct faint source",
+   "confidence": 2,
+   "reason": "faint compact blob at centre between spikes"
+  },
+  {
+   "code": "nrbxqe",
+   "key": "test:27724",
+   "id": "29675",
+   "star_id": "gaia:4854545429512865920",
+   "first": "galaxy or part of one",
+   "blind": "distinct faint source",
+   "confidence": 2,
+   "reason": "faint blob beside bright galaxy, in all bands"
+  },
+  {
+   "code": "nzdcrk",
+   "key": "test:399438",
+   "id": "468823",
+   "star_id": "gaia:4854443106211500032",
+   "first": "galaxy or part of one",
+   "blind": "distinct faint source",
+   "confidence": 1,
+   "reason": "clumpy source along spike line"
+  },
+  {
+   "code": "pbjmvx",
+   "key": "test:173029",
+   "id": "187910",
+   "star_id": "gaia:4854554706642237184",
+   "first": "unclear",
+   "blind": "spike of a very bright star outside its model",
+   "confidence": 3,
+   "reason": "straight streak across 13\" view, not removed"
+  },
+  {
+   "code": "plysde",
+   "key": "test:226510",
+   "id": "237564",
+   "star_id": "gaia:4854451764865531904",
+   "first": "unclear",
+   "blind": "distinct faint source",
+   "confidence": 1,
+   "reason": "faint knots near spike light",
+   "third": "spike residual",
+   "third_reason": "knots along subtracted spike line"
+  },
+  {
+   "code": "qetbaf",
+   "key": "test:648689",
+   "id": "655710",
+   "star_id": "gaia:4854636448459869568",
+   "first": "galaxy or part of one",
+   "blind": "distinct faint source",
+   "confidence": 3,
+   "reason": "compact dot above galaxy"
+  },
+  {
+   "code": "rozpiw",
+   "key": "test:260562",
+   "id": "257708",
+   "star_id": "gaia:4854748804804075776",
+   "first": "galaxy or part of one",
+   "blind": "distinct faint source",
+   "confidence": 2,
+   "reason": "compact source with faint fuzz"
+  },
+  {
+   "code": "rudenc",
+   "key": "test:593539",
+   "id": "608710",
+   "star_id": "roman:1509940",
+   "first": "galaxy or part of one",
+   "blind": "smooth halo",
+   "confidence": 1,
+   "reason": "halo of compact galaxy, knot nearby",
+   "third": "smooth halo",
+   "third_reason": "halo of bright compact object, knot nearby but not at centre"
+  },
+  {
+   "code": "sfafkg",
+   "key": "test:202577",
+   "id": "206865",
+   "star_id": "gaia:4854433416765272576",
+   "first": "detector defect",
+   "blind": "distinct faint source",
+   "confidence": 2,
+   "reason": "very sharp compact source in all bands, odd",
+   "third": "distinct faint source",
+   "third_reason": "compact spot in all four bands, sharper than PSF, odd"
+  },
+  {
+   "code": "syuqzi",
+   "key": "test:21558",
+   "id": "25443",
+   "star_id": "gaia:4854558967249777152",
+   "first": "unclear",
+   "blind": "distinct faint source",
+   "confidence": 2,
+   "reason": "compact round source just below a streak, all bands",
+   "third": "distinct faint source",
+   "third_reason": "compact source between streaks, all bands"
+  },
+  {
+   "code": "thijiy",
+   "key": "test:537069",
+   "id": "525807",
+   "star_id": "gaia:4854448328891706112",
+   "first": "distinct faint source",
+   "blind": "spike residual",
+   "confidence": 2,
+   "reason": "faint diagonal spike through centre",
+   "third": "spike residual",
+   "third_reason": "diagonal spike partly removed after subtraction"
+  },
+  {
+   "code": "uzksvi",
+   "key": "test:59025",
+   "id": "89003",
+   "star_id": "gaia:4854536805218548608",
+   "first": "smooth halo",
+   "blind": "distinct faint source",
+   "confidence": 2,
+   "reason": "faint knot on halo of nearby galaxy",
+   "third": "distinct faint source",
+   "third_reason": "small faint blob in F158, F062, F146"
+  },
+  {
+   "code": "vffiny",
+   "key": "test:178341",
+   "id": "193223",
+   "star_id": "gaia:4854554706642237184",
+   "first": "distinct faint source",
+   "blind": "galaxy or part of one",
+   "confidence": 2,
+   "reason": "outer edge of galaxy below"
+  },
+  {
+   "code": "vmrvmk",
+   "key": "test:611793",
+   "id": "617927",
+   "star_id": "gaia:4854641293182978304",
+   "first": "galaxy or part of one",
+   "blind": "distinct faint source",
+   "confidence": 2,
+   "reason": "small diffuse blob, survives subtraction"
+  },
+  {
+   "code": "vnajyn",
+   "key": "test:43734",
+   "id": "44168",
+   "star_id": "gaia:4854555634355163904",
+   "first": "galaxy or part of one",
+   "blind": "distinct faint source",
+   "confidence": 3,
+   "reason": "small dot next to brighter compact source"
+  },
+  {
+   "code": "vursjg",
+   "key": "test:398840",
+   "id": "468731",
+   "star_id": "gaia:4854443106211500032",
+   "first": "galaxy or part of one",
+   "blind": "distinct faint source",
+   "confidence": 2,
+   "reason": "small dot beside galaxy, crowded field"
+  },
+  {
+   "code": "vwclrj",
+   "key": "test:59781",
+   "id": "89927",
+   "star_id": "gaia:4854536805218548608",
+   "first": "smooth halo",
+   "blind": "galaxy or part of one",
+   "confidence": 2,
+   "reason": "faint smudge below galaxy, companion or outskirt",
+   "third": "galaxy or part of one",
+   "third_reason": "diffuse companion below bright galaxy in three bands"
+  },
+  {
+   "code": "weahlz",
+   "key": "test:377853",
+   "id": "385983",
+   "star_id": "gaia:4854429499755107712",
+   "first": "galaxy or part of one",
+   "blind": "distinct faint source",
+   "confidence": 2,
+   "reason": "middle knot of chain of three, odd"
+  },
+  {
+   "code": "wkluzn",
+   "key": "test:291320",
+   "id": "295420",
+   "star_id": "gaia:4854437299415710208",
+   "first": "galaxy or part of one",
+   "blind": "distinct faint source",
+   "confidence": 3,
+   "reason": "faint dot above galaxy, seen in all bands"
+  },
+  {
+   "code": "wzawpu",
+   "key": "test:615277",
+   "id": "r2-620690",
+   "star_id": "gaia:4854446404746390144",
+   "first": "galaxy or part of one",
+   "blind": "smooth halo",
+   "confidence": 2,
+   "reason": "smooth light of bright galaxy",
+   "third": "smooth halo",
+   "third_reason": "outer light of large galaxy, no source"
+  },
+  {
+   "code": "wznvvk",
+   "key": "test:322827",
+   "id": "336716",
+   "star_id": "gaia:4854443759046525312",
+   "first": "distinct faint source",
+   "blind": "nothing at the centre",
+   "confidence": 1,
+   "reason": "no source at centre, odd bad pixels near centre in bottom row",
+   "third": "detector defect",
+   "third_reason": "sharp black-white pixel pair in F062, F146, F213, odd"
+  },
+  {
+   "code": "xanncd",
+   "key": "test:324352",
+   "id": "r2-332825",
+   "star_id": "gaia:4854443793406263040",
+   "first": "galaxy or part of one",
+   "blind": "smooth halo",
+   "confidence": 2,
+   "reason": "smooth outer light of bright galaxy",
+   "third": "smooth halo",
+   "third_reason": "outskirts of bright round galaxy below"
+  },
+  {
+   "code": "xuuwon",
+   "key": "test:653325",
+   "id": "661061",
+   "star_id": "gaia:4854649092843534976",
+   "first": "galaxy or part of one",
+   "blind": "distinct faint source",
+   "confidence": 2,
+   "reason": "compact blob in a close pair"
+  },
+  {
+   "code": "yckdsb",
+   "key": "test:329969",
+   "id": "328056",
+   "star_id": "gaia:4854456025473092096",
+   "first": "distinct faint source",
+   "blind": "spike residual",
+   "confidence": 2,
+   "reason": "faint spike residual at centre, crowded dotted field, odd",
+   "third": "spike residual",
+   "third_reason": "faint striations where spike was subtracted"
+  },
+  {
+   "code": "ygyyki",
+   "key": "test:655314",
+   "id": "668525",
+   "star_id": "gaia:4854649363425089920",
+   "first": "galaxy or part of one",
+   "blind": "distinct faint source",
+   "confidence": 2,
+   "reason": "small diffuse blob beside over-subtracted spike"
+  },
+  {
+   "code": "ykclcj",
+   "key": "test:593541",
+   "id": "608712",
+   "star_id": "roman:1509940",
+   "first": "smooth halo",
+   "blind": "distinct faint source",
+   "confidence": 1,
+   "reason": "very faint smudge above galaxy",
+   "third": "distinct faint source",
+   "third_reason": "faint smudge above bright compact object"
+  },
+  {
+   "code": "zizkfl",
+   "key": "test:655309",
+   "id": "668520",
+   "star_id": "gaia:4854649363425089920",
+   "first": "unclear",
+   "blind": "spike of a very bright star outside its model",
+   "confidence": 2,
+   "reason": "unsubtracted streak crossing 13 inch view"
+  },
+  {
+   "code": "zkjqne",
+   "key": "test:544184",
+   "id": "532983",
+   "star_id": "gaia:4854448397611182976",
+   "first": "distinct faint source",
+   "blind": "spike of a very bright star outside its model",
+   "confidence": 2,
+   "reason": "horizontal streak crossing whole 13\" view",
+   "third": "spike of a very bright star outside its model",
+   "third_reason": "faint streak not removed, several streaks across 13\" view, below bright galaxy"
+  },
+  {
+   "code": "zmxkuc",
+   "key": "test:303827",
+   "id": "297458",
+   "star_id": "gaia:4854451180749984256",
+   "first": "distinct faint source",
+   "blind": "galaxy or part of one",
+   "confidence": 1,
+   "reason": "outskirts of a nearby bright compact source"
+  }
+ ],
+ "shortlist": [
+  {
+   "code": "dhpqst",
+   "key": "test:178039",
+   "id": "192921",
+   "star_id": "gaia:4854554706642237184",
+   "first": "galaxy or part of one",
+   "blind": "distinct faint source",
+   "confidence": 2,
+   "reason": "compact dot in a bright galaxy halo"
+  },
+  {
+   "code": "piqylk",
+   "key": "test:264600",
+   "id": "271107",
+   "star_id": "gaia:4854749835596227328",
+   "first": "galaxy or part of one",
+   "blind": "galaxy or part of one",
+   "confidence": 3,
+   "reason": "elongated galaxy at centre"
+  },
+  {
+   "code": "rozpiw",
+   "key": "test:260562",
+   "id": "257708",
+   "star_id": "gaia:4854748804804075776",
+   "first": "galaxy or part of one",
+   "blind": "distinct faint source",
+   "confidence": 2,
+   "reason": "compact source with faint fuzz"
+  },
+  {
+   "code": "utixcy",
+   "key": "test:22192",
+   "id": "26077",
+   "star_id": "gaia:4854558967249777152",
+   "first": "galaxy or part of one",
+   "blind": "galaxy or part of one",
+   "confidence": 2,
+   "reason": "upper companion of galaxy pair"
+  }
+ ],
+ "odd": [
+  {
+   "code": "afwvwn",
+   "key": "test:329814",
+   "id": "327901",
+   "star_id": "gaia:4854456025473092096",
+   "first": "distinct faint source",
+   "blind": "distinct faint source",
+   "confidence": 1,
+   "reason": "small dot beside spike residual, crowded dotted field, odd"
+  },
+  {
+   "code": "barqoz",
+   "key": "test:656531",
+   "id": "669749",
+   "star_id": "gaia:4854649363425089920",
+   "first": "galaxy or part of one",
+   "blind": "galaxy or part of one",
+   "confidence": 3,
+   "reason": "chain of knots between two galaxies, odd"
+  },
+  {
+   "code": "dyoqmv",
+   "key": "test:640255",
+   "id": "646685",
+   "star_id": "gaia:4854446885782695552",
+   "first": "galaxy or part of one",
+   "blind": "distinct faint source",
+   "confidence": 1,
+   "reason": "elongated feature near star spikes, odd"
+  },
+  {
+   "code": "ekintc",
+   "key": "test:558908",
+   "id": "604611",
+   "star_id": "gaia:4854643011169894656",
+   "first": "galaxy or part of one",
+   "blind": "galaxy or part of one",
+   "confidence": 2,
+   "reason": "outskirt of diffuse galaxy, F213 black blob odd"
+  },
+  {
+   "code": "enqyrw",
+   "key": "test:336963",
+   "id": "r2-337102",
+   "star_id": "roman:868735",
+   "first": "smooth halo",
+   "blind": "smooth halo",
+   "confidence": 2,
+   "reason": "smooth gradient of bright galaxy, odd sharp pixels nearby"
+  },
+  {
+   "code": "fanuua",
+   "key": "test:281189",
+   "id": "286662",
+   "star_id": "gaia:4854742345173267328",
+   "first": "unmodelled star",
+   "blind": "galaxy or part of one",
+   "confidence": 1,
+   "reason": "diffuse clumps beside rayed bright object, odd",
+   "third": "galaxy or part of one",
+   "third_reason": "diffuse patch beside unmodelled star with rays, seen in all bands"
+  },
+  {
+   "code": "imigrj",
+   "key": "test:21361",
+   "id": "25246",
+   "star_id": "gaia:4854558967249777152",
+   "first": "unclear",
+   "blind": "distinct faint source",
+   "confidence": 1,
+   "reason": "compact knot sitting on a long unmodelled streak, odd",
+   "third": "spike of a very bright star outside its model",
+   "third_reason": "streak crosses whole 13\" view, compact knot on it at centre, odd"
+  },
+  {
+   "code": "jldwom",
+   "key": "test:418206",
+   "id": "413666",
+   "star_id": "gaia:4854454135687487360",
+   "first": "distinct faint source",
+   "blind": "distinct faint source",
+   "confidence": 2,
+   "reason": "compact knot on a streak, odd"
+  },
+  {
+   "code": "kziccc",
+   "key": "test:399252",
+   "id": "465959",
+   "star_id": "gaia:4854443106211500032",
+   "first": "distinct faint source",
+   "blind": "distinct faint source",
+   "confidence": 1,
+   "reason": "faint dot in very crowded field, odd"
+  },
+  {
+   "code": "sfafkg",
+   "key": "test:202577",
+   "id": "206865",
+   "star_id": "gaia:4854433416765272576",
+   "first": "detector defect",
+   "blind": "distinct faint source",
+   "confidence": 2,
+   "reason": "very sharp compact source in all bands, odd",
+   "third": "distinct faint source",
+   "third_reason": "compact spot in all four bands, sharper than PSF, odd"
+  },
+  {
+   "code": "sonumg",
+   "key": "test:321575",
+   "id": "335453",
+   "star_id": "roman:759951",
+   "first": "distinct faint source",
+   "blind": "distinct faint source",
+   "confidence": 2,
+   "reason": "compact dot below spike; F062 masked pixels at centre, odd"
+  },
+  {
+   "code": "tglwnq",
+   "key": "test:654908",
+   "id": "668119",
+   "star_id": "gaia:4854649363425089920",
+   "first": "distinct faint source",
+   "blind": "distinct faint source",
+   "confidence": 2,
+   "reason": "compact source on an over-subtracted spike, odd"
+  },
+  {
+   "code": "ufpcrr",
+   "key": "test:520032",
+   "id": "553002",
+   "star_id": "gaia:4854449153525425792",
+   "first": "distinct faint source",
+   "blind": "distinct faint source",
+   "confidence": 2,
+   "reason": "compact source near spike, crowded field, odd"
+  },
+  {
+   "code": "weahlz",
+   "key": "test:377853",
+   "id": "385983",
+   "star_id": "gaia:4854429499755107712",
+   "first": "galaxy or part of one",
+   "blind": "distinct faint source",
+   "confidence": 2,
+   "reason": "middle knot of chain of three, odd"
+  },
+  {
+   "code": "wrjmhp",
+   "key": "test:58859",
+   "id": "88783",
+   "star_id": "gaia:4854536805218548608",
+   "first": "detector defect",
+   "blind": "detector defect",
+   "confidence": 2,
+   "reason": "sharp pixels in F158; identical ring in all lower bands, odd"
+  },
+  {
+   "code": "wvxwpg",
+   "key": "test:52374",
+   "id": "91878",
+   "star_id": "gaia:4854559448286127488",
+   "first": "distinct faint source",
+   "blind": "distinct faint source",
+   "confidence": 1,
+   "reason": "faint knot at the end of a chain of sources, odd"
+  },
+  {
+   "code": "wznvvk",
+   "key": "test:322827",
+   "id": "336716",
+   "star_id": "gaia:4854443759046525312",
+   "first": "distinct faint source",
+   "blind": "nothing at the centre",
+   "confidence": 1,
+   "reason": "no source at centre, odd bad pixels near centre in bottom row",
+   "third": "detector defect",
+   "third_reason": "sharp black-white pixel pair in F062, F146, F213, odd"
+  },
+  {
+   "code": "yckdsb",
+   "key": "test:329969",
+   "id": "328056",
+   "star_id": "gaia:4854456025473092096",
+   "first": "distinct faint source",
+   "blind": "spike residual",
+   "confidence": 2,
+   "reason": "faint spike residual at centre, crowded dotted field, odd",
+   "third": "spike residual",
+   "third_reason": "faint striations where spike was subtracted"
+  },
+  {
+   "code": "gssxvw",
+   "kind": "empty_on_spike",
+   "key": "random:289917",
+   "blind": "spike residual",
+   "reason": "spike of star in view at centre; repeated pixel pattern in lower bands, odd"
+  },
+  {
+   "code": "nhlopz",
+   "kind": "empty_on_spike",
+   "key": "random:102220",
+   "blind": "galaxy or part of one",
+   "reason": "faint linear feature from left object, odd"
+  },
+  {
+   "code": "ulzggo",
+   "kind": "catalogued",
+   "key": "real:634102",
+   "blind": "distinct faint source",
+   "reason": "knot in chain of compact sources, odd"
+  },
+  {
+   "code": "uoqjcn",
+   "kind": "empty_off_spike",
+   "key": "random:538058",
+   "blind": "nothing at the centre",
+   "reason": "no F158 data at centre, other bands empty, odd"
+  }
+ ],
+ "third_control_errors": {
+  "catalogued": {
+   "n": 1,
+   "wrong": 0,
+   "share": 0.0,
+   "answers": {
+    "distinct faint source": 1
+   }
+  },
+  "empty_off_spike": {
+   "n": 2,
+   "wrong": 0,
+   "share": 0.0,
+   "answers": {
+    "nothing at the centre": 2
+   }
+  },
+  "empty_on_spike": {
+   "n": 7,
+   "wrong": 0,
+   "share": 0.0,
+   "answers": {
+    "nothing at the centre": 1,
+    "smooth halo": 1,
+    "spike residual": 5
+   }
+  },
+  "empty_all": {
+   "n": 9,
+   "wrong": 0,
+   "share": 0.0
+  }
+ },
+ "inputs": {
+  "key_sha256": "1e4492a87e32fb835e575c2532fed1cb15c98e5892e1cc7ce343a0a5657cefa3",
+  "vetting_sha256": "2ce492484897458f5eee584359cf9c833d669f6f5563fc94937325022a1c23bd",
+  "third_key_sha256": "2da50357116cc7990f3446f50643be7124cb995461cbb55bffe445b3bf406cb6",
+  "answers_sha256": {
+   "batch_01.txt": "6030cda6b9b59496c0f7684cbf770d53f0cfd0a607591f9b569c4c0e1f2251ae",
+   "batch_02.txt": "a0a1cd3a672fa9cda1f5f888f897ac48e7a95e06bc92b04afe2748bf7654f185",
+   "batch_03.txt": "f6db19bfe4eafb665aed1ca4212a9ef742506e55be46ab2b5b5213bc34f19d07",
+   "batch_04.txt": "eeb1c58979646522f4d2c81f15c6e04508a40484eb072a51007319ce1cd0283f",
+   "batch_05.txt": "7169d84204f95c509c428e0fcd5c0fcd78e7644531cd6e939ac9c45f8edad710",
+   "batch_06.txt": "15b85fdfe86249608df8e12a074dd9c180cb55ee4080f6bd4f9bb8bf00788d0c",
+   "batch_07.txt": "15c61b8d40dbceb3e723fa2b5314524d52709d83ef73810cf9b618a60ed41b95",
+   "third_01.txt": "9b56d1493c9a16559f6d4afa6e2e83f7ad22f121a95dd7eba78434b06fd5bb67"
+  }
+ },
+ "third_look_missing": [],
+ "blind_answer_missing": [],
+ "verdict": "keep: the 79% stays, quoted with the blind kappa and the disagreement range"
+}

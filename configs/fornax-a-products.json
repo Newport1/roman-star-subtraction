@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "products": [
+    {
+      "dataset_id": "r0106001001001003001_0001_wfi01_f158",
+      "filename": "r0106001001001003001_0001_wfi01_f158_cal.asdf",
+      "kind": "cal",
+      "size_bytes": 214901744,
+      "filter_name": "F158",
+      "detector": "WFI01",
+      "sha256": "9dc9a114b46871a7002683773ff3deed6b7857f63d8ce567e73130bf397cdbed"
+    },
+    {
+      "dataset_id": "r01060_p_v01001001003001_052m38x62y61_f158",
+      "filename": "r01060_p_v01001001003001_052m38x62y61_f158_coadd.asdf",
+      "kind": "mosaic",
+      "size_bytes": 507323183,
+      "filter_name": "F158",
+      "detector": null,
+      "sha256": "0970db4727a3fcf52190498cb1a0e2c4f09f1fb3f8565c2def2c8fb4d40ebda7"
+    },
+    {
+      "dataset_id": "r0106001001001003001_0001_wfi01_f158",
+      "filename": "r0106001001001003001_0001_wfi01_f158_cat.parquet",
+      "kind": "catalog",
+      "size_bytes": 12925821,
+      "filter_name": "F158",
+      "detector": "WFI01",
+      "sha256": "383df47b220ce5930d9df9a66051bd09b86c8a8b1a2a1ba4996f74585987560f"
+    },
+    {
+      "dataset_id": "r0106001001001003001_0001_wfi01_f158",
+      "filename": "r0106001001001003001_0001_wfi01_f158_segm.asdf",
+      "kind": "segmentation",
+      "size_bytes": 69086102,
+      "filter_name": "F158",
+      "detector": "WFI01",
+      "sha256": "e2ea050a74ffeca61209e2427be4ab41978d67e95f6d3fd66b47dabd72edcd6a"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+[build-system]
+requires = ["hatchling>=1.27,<2"]
+build-backend = "hatchling.build"
+
+[project]
+name = "roman-psf-research"
+version = "0.1.0"
+description = "Reproducible Roman WFI optical simulation and commissioning-data validation"
+requires-python = ">=3.14,<3.15"
+dependencies = [
+    "asdf>=6,<7",
+    "astropy>=7.0",
+    "astroquery==0.4.12",
+    "matplotlib>=3.10",
+    "numpy>=2.2",
+    "photutils>=3.1,<4",
+    "roman-datamodels==1.2.0",
+    "scipy>=1.15",
+    "stpsf[roman]==2.3.1",
+]
+
+[project.optional-dependencies]
+cuda = [
+    "torch==2.14.1+cu130; sys_platform == 'win32' and platform_machine == 'AMD64'",
+    "torch==2.14.1+cu130; sys_platform == 'linux' and platform_machine == 'x86_64'",
+]
+
+[dependency-groups]
+dev = ["pytest>=9,<10"]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/roman_psf"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+
+[tool.uv.sources]
+torch = { index = "pytorch-cu130" }
+
+[[tool.uv.index]]
+name = "pytorch-cu130"
+url = "https://download.pytorch.org/whl/cu130"
+explicit = true
