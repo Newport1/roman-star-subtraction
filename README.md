@@ -1,3 +1,6 @@
+<img width="2130" height="2190" alt="before_after" src="https://github.com/user-attachments/assets/d217d37e-2435-42f0-a32a-171cc8e19cd2" />
+
+
 # Roman PSF Reconstruction
 
 The first milestone validates local CUDA execution and measures how a physical
