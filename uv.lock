@@ -1,10 +1,10 @@
 version = 1
-revision = 3
+revision = 5
 requires-python = "==3.14.*"
 resolution-markers = [
     "platform_machine == 'AMD64' and sys_platform == 'win32'",
     "platform_machine == 'x86_64' and sys_platform == 'linux'",
-    "(platform_machine != 'x86_64' and sys_platform == 'linux') or (platform_machine != 'AMD64' and sys_platform == 'win32') or (sys_platform != 'linux' and sys_platform != 'win32')",
+    "(platform_machine != 'AMD64' and platform_machine != 'x86_64') or (platform_machine == 'AMD64' and sys_platform == 'linux') or (platform_machine == 'x86_64' and sys_platform == 'win32') or (sys_platform != 'linux' and sys_platform != 'win32')",
 ]
 
 [[package]]
@@ -1294,19 +1294,24 @@ wheels = [
 ]
 
 [[package]]
-name = "roman-psf-research"
+name = "roman-star-subtraction"
 version = "0.1.0"
 source = { editable = "." }
 dependencies = [
     { name = "asdf" },
     { name = "astropy" },
     { name = "astroquery" },
+    { name = "gwcs" },
     { name = "matplotlib" },
     { name = "numpy" },
     { name = "photutils" },
+    { name = "pyarrow" },
+    { name = "pyvo" },
+    { name = "requests" },
     { name = "roman-datamodels" },
     { name = "scipy" },
     { name = "stpsf", extra = ["roman"] },
+    { name = "synphot" },
 ]
 
 [package.optional-dependencies]
@@ -1324,12 +1329,17 @@ requires-dist = [
     { name = "asdf", specifier = ">=6,<7" },
     { name = "astropy", specifier = ">=7.0" },
     { name = "astroquery", specifier = "==0.4.12" },
+    { name = "gwcs", specifier = ">=1.0" },
     { name = "matplotlib", specifier = ">=3.10" },
     { name = "numpy", specifier = ">=2.2" },
     { name = "photutils", specifier = ">=3.1,<4" },
+    { name = "pyarrow", specifier = ">=14" },
+    { name = "pyvo", specifier = ">=1.5" },
+    { name = "requests", specifier = ">=2.32" },
     { name = "roman-datamodels", specifier = "==1.2.0" },
     { name = "scipy", specifier = ">=1.15" },
     { name = "stpsf", extras = ["roman"], specifier = "==2.3.1" },
+    { name = "synphot", specifier = ">=1.2" },
     { name = "torch", marker = "platform_machine == 'x86_64' and sys_platform == 'linux' and extra == 'cuda'", specifier = "==2.14.1+cu130", index = "https://download.pytorch.org/whl/cu130" },
     { name = "torch", marker = "platform_machine == 'AMD64' and sys_platform == 'win32' and extra == 'cuda'", specifier = "==2.14.1+cu130", index = "https://download.pytorch.org/whl/cu130" },
 ]

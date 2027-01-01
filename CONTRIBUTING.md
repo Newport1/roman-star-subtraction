@@ -3,15 +3,28 @@
 Issues and pull requests are welcome. This is a small, unreviewed project: if a
 number looks wrong, saying so is a useful contribution.
 
+Public repository: [https://github.com/Newport1/roman-star-subtraction](https://github.com/Newport1/roman-star-subtraction).
+Install the distribution `roman-star-subtraction`. Import the package as
+`roman_psf`.
+
 ## Start without any data
 
-The tests use small synthetic images, need no downloads and no GPU, and pass on
-Linux and Windows. With [uv](https://docs.astral.sh/uv/):
+The tests use small synthetic images, need no downloads and no GPU, and are
+the only workflow this repository can run without the archive products. With
+[uv](https://docs.astral.sh/uv/) and CPython 3.14:
 
 ```bash
 uv sync --locked
 uv run --locked pytest -q
 ```
+
+Tests marked `synthetic` are the unit suite. Tests marked `data` need the
+Fornax A catalogs and mosaics and are skipped unless those files are present.
+CI runs the synthetic tests.
+
+These tests do **not** reproduce the published Fornax A numbers (released
+area, injection recovery, or the 293 uncatalogued detections). There is no
+small sample command that rebuilds that result without the large datasets.
 
 ## Rerun the Fornax A subtraction
 
@@ -19,7 +32,9 @@ This needs a lot of disk: about 13 GB of source catalogs, 47 GB of F158
 mosaics, and many more GB of level-2 F158 exposures. The unpacked STPSF
 reference data must be in `STPSF_PATH` (see the README). The steps below are
 the order the work was done in. They have **not** been rerun end to end from a
-fresh clone, so please report where they break.
+fresh clone of this public repository, so please report where they break.
+
+The published Fornax A result cannot be reproduced from a clone alone.
 
 ```bash
 run="uv run --locked python -m roman_psf"

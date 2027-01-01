@@ -429,7 +429,7 @@ def software_versions():
     from importlib import metadata
 
     versions = {"python": platform.python_version()}
-    for name in ("roman-psf-research", "numpy", "scipy", "pyarrow", "astropy", "astroquery", "pyvo"):
+    for name in ("roman-star-subtraction", "numpy", "scipy", "pyarrow", "astropy", "astroquery", "pyvo"):
         try:
             versions[name] = metadata.version(name)
         except metadata.PackageNotFoundError:

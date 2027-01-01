@@ -3,21 +3,31 @@ requires = ["hatchling>=1.27,<2"]
 build-backend = "hatchling.build"
 
 [project]
-name = "roman-psf-research"
+name = "roman-star-subtraction"
 version = "0.1.0"
-description = "Reproducible Roman WFI optical simulation and commissioning-data validation"
+description = "Roman WFI bright-star and diffraction-spike subtraction using STPSF and corrections learned from other stars"
+readme = "README.md"
 requires-python = ">=3.14,<3.15"
 dependencies = [
     "asdf>=6,<7",
     "astropy>=7.0",
     "astroquery==0.4.12",
+    "gwcs>=1.0",
     "matplotlib>=3.10",
     "numpy>=2.2",
     "photutils>=3.1,<4",
+    "pyarrow>=14",
+    "pyvo>=1.5",
+    "requests>=2.32",
     "roman-datamodels==1.2.0",
     "scipy>=1.15",
     "stpsf[roman]==2.3.1",
+    "synphot>=1.2",
 ]
+
+[project.urls]
+Homepage = "https://github.com/Newport1/roman-star-subtraction"
+Repository = "https://github.com/Newport1/roman-star-subtraction"
 
 [project.optional-dependencies]
 cuda = [
@@ -34,6 +44,10 @@ packages = ["src/roman_psf"]
 [tool.pytest.ini_options]
 testpaths = ["tests"]
 pythonpath = ["."]
+markers = [
+    "synthetic: unit tests on small synthetic images; no archive catalogs or mosaics",
+    "data: needs Fornax A catalogs and mosaics; skipped when those products are absent",
+]
 
 [tool.uv.sources]
 torch = { index = "pytorch-cu130" }

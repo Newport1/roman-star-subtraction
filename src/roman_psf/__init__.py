@@ -1,1 +1,1 @@
-"""Optical validation tools for Roman Wide Field Instrument commissioning data."""
+"""Roman WFI bright-star and diffraction-spike subtraction."""

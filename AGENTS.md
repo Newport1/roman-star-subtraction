@@ -1,4 +1,4 @@
-# Roman PSF research
+# Roman star subtraction
 
 - Work on feature branches and use a pull request for review.
 - Treat downloaded observations as immutable. Keep observations, reference data, and generated binary products outside Git.

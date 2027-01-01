@@ -1,38 +1,107 @@
 <img width="2130" height="2190" alt="before_after" src="https://github.com/user-attachments/assets/d217d37e-2435-42f0-a32a-171cc8e19cd2" />
 
+# Roman star and diffraction-spike subtraction
 
-# Roman PSF Reconstruction
+Bright stars in Roman WFI mosaics cover nearby sky with a saturated core, a
+halo, and twelve diffraction spikes. A circular mask around each star throws
+that sky away, including real sources that sit on or beside a spike.
 
-The first milestone validates local CUDA execution and measures how a physical
-Roman WFI point-spread function models commissioning stars in the Fornax A
-field. [STATE.md](STATE.md) records the exposure, measurements, and open checks.
+This repository is the public snapshot of a subtraction method for that
+problem. Each bright star is modelled with STPSF for the detectors that
+observed it. Small corrections learned from other stars in the same field
+are then added: a stack of the core, a spike-angle and spike-brightness
+correction, and a core residual. The fitted model is subtracted so the
+released sky can be searched. The Python import path is `roman_psf`. The
+installable distribution is `roman-star-subtraction`
+([Newport1/roman-star-subtraction](https://github.com/Newport1/roman-star-subtraction)).
 
-## Bright-star and diffraction-spike subtraction
+The figure above is the existing before/after image for this work.
+
+## Results
+
+These numbers are from the Fornax A F158 run recorded in this repository.
+They are not a new measurement.
 
 In the Fornax A F158 mosaics (program 1060), subtracting each bright star's
-detector-dependent PSF releases 18.4 of the 73.6 arcmin² that a circular star mask
-removes (95% range 10-37). At 0.3 of the mask radius, recovery of injected
-sources on spikes rises from 55% to 92%. It has been tested on one field and one
-filter, is not peer reviewed, and found nothing new or anomalous.
+detector-dependent PSF releases 18.4 of the 73.6 arcmin² that a circular star
+mask removes. The mask-geometry bootstrap 95% range for that released area is
+9.8–37.2 arcmin². At 0.3 of the mask radius, recovery of injected 20–23 mag
+sources on spikes rises from 0.55 with no subtraction to 0.92 after
+subtraction. On hold-out stars, the median spike residual at 30–100 px is
+0.54 of the earlier hybrid model.
+
+The released sky holds 293 F158 detections that are not in `master_l3`.
+232 of those 293 (79%) were judged real by eye. A later blind second look
+put the real share at 78% (95% range 71–84%). None of the 293 passes the
+first-look lead criteria. The search found nothing new or anomalous.
 
 - Method, results and limits: [reports/fornax-a-spikes.md](reports/fornax-a-spikes.md)
 - Check of the recovered detections: [vetting](reports/fornax-a-newzone-vetting.md),
   [blind second look](reports/fornax-a-newzone-blind-look.md)
+- Summary JSON written by the run: [reports/fornax-a-spikes/](reports/fornax-a-spikes/)
 
 The code and reports were written by AI agents under the repository owner's direction.
 
-**Want to help?** [CONTRIBUTING.md](CONTRIBUTING.md) shows how to run it and what is still open.
+**Want to help?** [CONTRIBUTING.md](CONTRIBUTING.md) shows how to run the
+tests and what is still open.
 
 This work is based on observations made with the NASA Nancy Grace Roman Space
 Telescope, obtained from the Mikulski Archive for Space Telescopes at STScI,
 operated by AURA under NASA contract NAS5-26555. The observations are not
 included in this repository.
 
+## Limitations
+
+- **One field, one filter.** The detector-dependent subtraction was run on
+  Fornax A (program 1060) in F158 only. Program 1061 was run with the earlier
+  hybrid model and has not been redone with the detector-dependent one.
+- **Not peer reviewed.** This is an unreviewed public snapshot.
+- **Found nothing new.** The lead search on the released sky found no new or
+  anomalous source.
+- **Full reproduction needs large datasets.** Rerunning the Fornax A
+  subtraction needs about 13 GB of source catalogs, 47 GB of F158 mosaics,
+  and further level-2 F158 exposures. Those products are not in Git. The
+  published Fornax A numbers cannot be reproduced from this repository alone.
+- **No small sample workflow reproduces the Fornax A result.** The unit tests
+  exercise the subtraction math on synthetic images. They do not rebuild the
+  18.4 arcmin² measurement, the injection-recovery table, or the 293-detection
+  list.
+- **The full Fornax A workflow has not been rerun from a fresh clone** of this
+  public snapshot. See [CONTRIBUTING.md](CONTRIBUTING.md).
+- Inside 30 px the residuals are still several times the pixel error. Stars
+  brighter than about G = 9 keep the old mask. The model ends at 1,560 px;
+  longer spikes are flagged, not subtracted.
+
+## What can be run without the archive data
+
+The tests use small synthetic images. They need no downloads and no GPU.
+With [uv](https://docs.astral.sh/uv/) and CPython 3.14, from a clone of this
+repository:
+
+```bash
+uv sync --locked
+uv run --locked pytest -q
+```
+
+That is the supported small workflow. It checks the code. It does not
+reproduce the Fornax A science numbers.
+
 ## Environment
 
-From this repository in PowerShell, use CPython 3.14 and the checked-in
-`uv.lock`. The CUDA extra selects the PyTorch CUDA 13.0 wheel. The optics
+The checked-in `uv.lock` pins the environment. CPython 3.14 is required
+(`.python-version` is 3.14.7). The CUDA extra selects the PyTorch CUDA 13.0
+wheel and is only needed for the CUDA environment check. The optics
 calculation uses STPSF's CPU path.
+
+Linux or macOS, for the unit tests:
+
+```bash
+uv sync --locked
+uv run --locked pytest -q
+```
+
+Windows PowerShell, including the CUDA extra and the STPSF reference data
+used by the commissioning and subtraction runs:
 
 ```powershell
 uv sync --locked --extra cuda
@@ -48,6 +117,9 @@ uv run --locked --extra cuda pytest -q
 The verified full STPSF 2.3.0 reference archive has SHA-256
 `c1bcaacea472b424795ae8b202ade2a330328ee01bc2de1f8d0030a4b14e7431`.
 [STPSF installation](https://stpsf.readthedocs.io/en/stable/installation.html)
+
+The original commissioning notes below still describe the first optical
+check on one L2 exposure. They are not the subtraction result.
 
 ## Commissioning run
 

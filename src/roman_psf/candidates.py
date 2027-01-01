@@ -21,7 +21,7 @@ import numpy as np
 
 from .l2vet import AB_NJY, SETTINGS as L2, _num, _weighted_chi2, dq_names, row_unusable
 
-USER_AGENT = "roman-psf-research/0.1 (research use)"
+USER_AGENT = "roman-star-subtraction/0.1 (research use)"
 SETTINGS = {"min_points": 3, "min_motion_dof": 4, "motion_snr": 5.0, "min_centroid_snr": 5.0, "centroid_floor_arcsec": 0.02,
             "skybot_radius_deg": 3.0, "match_arcsec": 30.0}
 
@@ -168,7 +168,7 @@ def skybot(cache, key, ra, dec, mjd):
                        params={"-ep": f"{mjd + 2400000.5:.6f}", "-ra": f"{ra:.6f}", "-dec": f"{dec:.6f}",
                                "-rd": SETTINGS["skybot_radius_deg"], "-mime": "text", "-output": "object",
                                "-loc": "500", "-filter": "0", "-objFilter": "111", "-refsys": "EQJ2000",
-                               "-from": "roman-psf-research"}, timeout=180)
+                               "-from": "roman-star-subtraction"}, timeout=180)
     text = Path(path).read_text(encoding="utf-8", errors="replace")
     objects = []
     for line in text.splitlines():

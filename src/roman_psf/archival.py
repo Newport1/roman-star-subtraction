@@ -23,7 +23,7 @@ from pathlib import Path
 
 import numpy as np
 
-USER_AGENT = "roman-psf-research/0.1 (archival cut-outs; research use)"
+USER_AGENT = "roman-star-subtraction/0.1 (archival cut-outs; research use)"
 LEADS = {"34860": (51.2021108, -37.1518258), "449221": (50.8388965, -37.0127889)}
 ROMAN_MJD = 61354.7  # 2026-11-10/11, the program 1060 visit
 # Vega -> AB offsets (AB = Vega + offset): VISTA from Gonzalez-Fernandez et al. (2018, CASU),
